@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # js-runtime-cpp
 
 ## Test your own JavaScript code
@@ -239,3 +240,6 @@ Expected outputs live in `tests/expected/` and are checked by `run_all_tests.ps1
 ## License
 
 Hackathon submission — use as needed for evaluation.
+=======
+# js-runtime-cpp
+>>>>>>> 5b47bc91f344a7ed4ddc03f8843e720c632abbc3

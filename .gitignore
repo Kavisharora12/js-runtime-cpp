@@ -1,0 +1,24 @@
+# Build output
+build/
+*.exe
+*.o
+*.obj
+*.out
+jsruntime
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
